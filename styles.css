@@ -297,10 +297,7 @@ main:focus-visible {
   }
 }
 
-/* Fallback:
-   Si @container no es compatible, el layout sigue funcionando con Flexbox y Media Queries.
-   La adaptacion principal depende del viewport; las mejoras internas por componente son progresivas.
-*/
+
 @container plant-card (max-width: 22rem) {
   .plant-card {
     padding-block: 1rem;
