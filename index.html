@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body data-source="catalogo-botanico" data-format="xml" data-feed="plantas.xml" data-category="plantas-interior">
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
   <div class="page-shell">
 
     <nav class="site-nav" aria-label="Navegacion principal">
@@ -27,7 +28,7 @@
       </p>
     </header>
 
-    <main class="content" aria-labelledby="plantas-title">
+    <main id="main-content" class="content" tabindex="-1" aria-labelledby="plantas-title">
       <section class="intro card" aria-labelledby="plantas-title">
         <h2 id="plantas-title">Especies destacadas</h2>
         <p>
@@ -41,6 +42,13 @@
         <h2 id="coleccion-title">Coleccion interior</h2>
         <div class="cards-grid">
           <article class="card plant-card" aria-labelledby="monstera-title">
+            <img
+              class="plant-image"
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Monstera_deliciosa_19zz.jpg"
+              alt="Hojas grandes de una Monstera deliciosa con perforaciones naturales"
+              loading="lazy"
+              decoding="async"
+            >
             <p class="plant-tag">Luz media</p>
             <h3 id="monstera-title">Monstera Deliciosa</h3>
             <p>
@@ -50,6 +58,13 @@
           </article>
 
           <article class="card plant-card" aria-labelledby="helecho-title">
+            <img
+              class="plant-image"
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Nephrolepis_exaltata_-_Lyman_Plant_House%2C_Smith_College_-_DSC04286.JPG"
+              alt="Frondas verdes de un helecho Boston en primer plano"
+              loading="lazy"
+              decoding="async"
+            >
             <p class="plant-tag">Humedad alta</p>
             <h3 id="helecho-title">Helecho Boston</h3>
             <p>
@@ -59,6 +74,13 @@
           </article>
 
           <article class="card plant-card" aria-labelledby="pothos-title">
+            <img
+              class="plant-image"
+              src="https://www.picturethisai.com/wiki-image/1080/236778544853385216.jpeg"
+              alt="Hojas verdes de un pothos dorado con variaciones claras"
+              loading="lazy"
+              decoding="async"
+            >
             <p class="plant-tag">Crecimiento noble</p>
             <h3 id="pothos-title">Pothos Dorado</h3>
             <p>
@@ -92,7 +114,8 @@
     </aside>
 
     <footer class="site-footer">
-      <p>Galeria verde para espacios serenos y luminosos.</p>
+      <p>Galeria para espacios serenos y luminosos.</p>
+      <p class="credits">Imagenes botanicas referenciadas desde Wikimedia Commons.</p>
     </footer>
   </div>
 </body>

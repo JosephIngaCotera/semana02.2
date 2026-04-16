@@ -4,6 +4,7 @@
   --color-text: #183026;
   --color-accent: #2f6b3b;
   --color-border: #b8d3bd;
+  --color-focus: #14532d;
 
   --font-body: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 
@@ -27,6 +28,24 @@ body {
     radial-gradient(circle at top, rgba(47, 107, 59, 0.18), transparent 35%),
     linear-gradient(180deg, #f9fff8 0%, var(--color-bg) 100%);
   line-height: 1.6;
+}
+
+.skip-link {
+  position: absolute;
+  inset-block-start: 0.75rem;
+  inset-inline-start: 0.75rem;
+  z-index: 10;
+  padding-block: 0.7rem;
+  padding-inline: 1rem;
+  border-radius: 0.75rem;
+  background-color: var(--color-focus);
+  color: #ffffff;
+  text-decoration: none;
+  transform: translateY(-140%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
 }
 
 .page-shell {
@@ -100,10 +119,27 @@ h1 {
   font-weight: 600;
 }
 
+.site-nav a:hover {
+  background-color: #edf7ed;
+}
+
+.site-nav a:focus-visible,
+.skip-link:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
 .content {
   grid-area: main;
   display: grid;
   gap: var(--space-section);
+}
+
+#plantas-title,
+#ambiente-title,
+#cuidados-title,
+#coleccion-title {
+  scroll-margin-top: 1rem;
 }
 
 .card {
@@ -138,6 +174,16 @@ h1 {
   flex-basis: 16rem;
   flex-grow: 1;
   flex-shrink: 1;
+}
+
+.plant-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin-block-end: 1rem;
+  border-radius: 0.9rem;
+  border: 1px solid rgba(47, 107, 59, 0.15);
 }
 
 .plant-tag {
@@ -188,6 +234,16 @@ h1 {
   padding-block: 0.5rem;
   color: #3a5942;
   text-align: center;
+}
+
+.credits {
+  margin-block-start: 0.4rem;
+  font-size: 0.95rem;
+}
+
+main:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 0.5rem;
 }
 
 @media (max-width: 479px) {
